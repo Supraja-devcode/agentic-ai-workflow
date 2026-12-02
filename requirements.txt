@@ -1,0 +1,4 @@
+# langgraph is optional here — the demo runs in plain Python (see README).
+# Install these to port the same nodes/tools to a real LangGraph StateGraph.
+langgraph==0.2.62
+langchain-core==0.3.34
